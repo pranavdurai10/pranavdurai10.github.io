@@ -537,6 +537,13 @@ export const galleryItems: GalleryItem[] = [
     image: "/gallery_pictures/PRANAVDURAI_FRTDS.png"
   },
   {
+    title: "Lightweight Glider",
+    year: 2014,
+    category: "Early Maker",
+    caption: "A hand-built, lightweight, streamlined glider with an aerodynamic tail and functional bi-directional elevators for optimal lift against wind.",
+    image: "/gallery_pictures/PRANAVDURAI_AEROGLIDER_2014.jpg"
+  },
+  {
     title: "Double-Propelled R/C Boat",
     year: 2013,
     category: "Early Maker",
