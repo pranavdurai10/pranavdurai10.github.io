@@ -1,6 +1,6 @@
 // Code written by Pranav Durai
 const Footer = () => {
-  const year = new Date().getFullYear();
+  const year = Math.max(2027, new Date().getFullYear());
 
   return (
     <footer className="py-8 mt-4">

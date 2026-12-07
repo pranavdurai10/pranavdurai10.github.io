@@ -14,23 +14,35 @@
   <link rel="me" href="https://orcid.org/0000-0001-5714-074X" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#fafafa" />
+  <!-- Apply the theme before first paint to avoid a light flash. Keep in sync with ThemeToggle.tsx -->
+  <script>
+    (function () {
+      var stored = null;
+      try { stored = localStorage.getItem("theme"); } catch (e) {}
+      var dark = stored ? stored === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (dark) {
+        document.documentElement.classList.add("dark");
+        document.querySelector('meta[name="theme-color"]').setAttribute("content", "#09090b");
+      }
+    })();
+  </script>
   <title>Pranav Durai</title>
   <meta name="description"
-    content="Applied AI Researcher &amp; Systems Engineer building intelligence for robotics, healthcare, and planetary environments." />
+    content="AI Researcher &amp; Systems Engineer building intelligence for robotics, healthcare, and planetary environments." />
   <meta name="keywords"
     content="Pranav Durai, AI Researcher, Computer Vision, Robotics, FRNTL, Mars, Medical Imaging, Deep Learning" />
   <meta name="author" content="Pranav Durai" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta property="og:title" content="Pranav Durai — Applied AI Researcher &amp; Systems Engineer" />
+  <meta property="og:title" content="Pranav Durai — AI Researcher &amp; Systems Engineer" />
   <meta property="og:description"
-    content="Applied AI Researcher &amp; Systems Engineer building intelligence for robotics, healthcare, and planetary environments." />
+    content="AI Researcher &amp; Systems Engineer building intelligence for robotics, healthcare, and planetary environments." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://pranavdurai10.github.io/" />
   <meta property="og:image" content="https://pranavdurai10.github.io/PDURAI_GITHUB.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Pranav Durai — Applied AI Researcher &amp; Systems Engineer" />
+  <meta name="twitter:title" content="Pranav Durai — AI Researcher &amp; Systems Engineer" />
   <meta name="twitter:description"
-    content="Applied AI Researcher &amp; Systems Engineer building intelligence for robotics, healthcare, and planetary environments." />
+    content="AI Researcher &amp; Systems Engineer building intelligence for robotics, healthcare, and planetary environments." />
   <meta name="twitter:image" content="https://pranavdurai10.github.io/PDURAI_GITHUB.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -52,38 +64,18 @@
         "name": "Pranav Durai",
         "givenName": "Pranav",
         "familyName": "Durai",
-        "jobTitle": "Applied AI Researcher & Systems Engineer",
-        "description": "Applied AI Researcher & Systems Engineer building intelligence for robotics, healthcare, and planetary environments.",
+        "jobTitle": "AI Researcher & Systems Engineer",
+        "description": "AI Researcher & Systems Engineer building intelligence for robotics, healthcare, and planetary environments.",
         "image": "https://pranavdurai10.github.io/PDURAI_GITHUB.png",
         "email": "pranavdurai10@gmail.com",
-        "worksFor": [
-          {
-            "@type": "Organization",
-            "name": "FRNTL",
-            "description": "Building intelligent and rugged humanoids for heavy industries"
-          },
-          {
-            "@type": "EducationalOrganization",
-            "name": "Stanford University School of Medicine",
-            "url": "https://med.stanford.edu/"
-          }
-        ],
         "alumniOf": {
           "@type": "EducationalOrganization",
           "name": "Cambridge Institute of Technology"
         },
-        "hasOccupation": [
-          {
-            "@type": "Occupation",
-            "name": "Co-Founder & CTO",
-            "occupationLocation": { "@type": "Place", "name": "Bengaluru, India" }
-          },
-          {
-            "@type": "Occupation",
-            "name": "Research Fellow",
-            "occupationLocation": { "@type": "Place", "name": "Palo Alto, California, USA" }
-          }
-        ],
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "AI Researcher & Systems Engineer"
+        },
         "award": [
           "TIFAC VISION 2047 Award — National Level Finalist, Indian Institute of Science",
           "Rising Star Award — OpenCV",
@@ -119,7 +111,7 @@
         "@id": "https://pranavdurai10.github.io/#website",
         "url": "https://pranavdurai10.github.io/",
         "name": "Pranav Durai",
-        "description": "Personal website of Pranav Durai — Applied AI Researcher & Systems Engineer",
+        "description": "Personal website of Pranav Durai — AI Researcher & Systems Engineer",
         "publisher": {
           "@id": "https://pranavdurai10.github.io/#person"
         }
@@ -135,9 +127,9 @@
   <noscript>
     <article itemscope itemtype="https://schema.org/Person">
       <h1 itemprop="name">Pranav Durai</h1>
-      <p itemprop="jobTitle">Applied AI Researcher &amp; Systems Engineer</p>
-      <p itemprop="description">Building intelligence for robotics, healthcare, and planetary environments. Co-Founder &amp; CTO at FRNTL. Research Fellow at Stanford University School of Medicine.</p>
-      <img src="/PDURAI_GITHUB.png" alt="Pranav Durai — Applied AI Researcher and Systems Engineer" itemprop="image" width="148" height="148" />
+      <p itemprop="jobTitle">AI Researcher &amp; Systems Engineer</p>
+      <p itemprop="description">Building intelligence for robotics, healthcare, and planetary environments.</p>
+      <img src="/PDURAI_GITHUB.png" alt="Pranav Durai — AI Researcher and Systems Engineer" itemprop="image" width="148" height="148" />
 
       <section>
         <h2>Milestones</h2>
@@ -189,17 +181,6 @@
           <img src="/gallery_pictures/PRANAVDURAI_SHOEBOX_COMPUTER_2012.jpg" alt="Pranav Durai PRANAV-1 shoebox computer built from scraps Pentium 4 custom kernel 2012" width="320" height="240" loading="lazy" />
           <figcaption>The Shoebox Computer — PRANAV-1 (2012)</figcaption>
         </figure>
-      </section>
-
-      <section>
-        <h2>Experience</h2>
-        <ul>
-          <li><strong>Co-Founder &amp; CTO</strong> — FRNTL (Sep 2025 – Present)</li>
-          <li><strong>Research Fellow</strong> — Stanford University School of Medicine (Jun 2023 – Present). Area of Research: Multi-bed PET-CT Imaging for Early Detection of Cancer Cells.</li>
-          <li><strong>Technology Strategist</strong> — REPLACI (Oct 2024 – Present)</li>
-          <li><strong>Senior Perception Engineer</strong> — Origin (Aug 2024 – Aug 2025). Built and scaled the Computer Vision &amp; Perception Team as a Founding Engineer.</li>
-          <li><strong>Senior Computer Vision Engineer</strong> — OpenCV, Palo Alto (Apr 2023 – Aug 2024). Machine Perception, 3D LiDAR, Multi-Modal Digital Pathology.</li>
-        </ul>
       </section>
 
       <section>

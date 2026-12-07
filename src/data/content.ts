@@ -1,18 +1,4 @@
 // Code written by Pranav Durai
-export interface ExperienceRole {
-  title: string;
-  duration: string;
-  bullets: string[];
-}
-
-export interface Experience {
-  organization: string;
-  type?: string;
-  location?: string;
-  overallDuration?: string;
-  roles: ExperienceRole[];
-}
-
 export interface Publication {
   title: string;
   authors?: string;
@@ -43,180 +29,6 @@ export interface Talk {
   link?: string;
 }
 
-export interface Achievement {
-  text: string;
-}
-
-export const experiences: Experience[] = [
-  {
-    organization: "FRNTL",
-    type: "Full-time",
-    location: "Greater Bengaluru Area · On-site",
-    roles: [
-      {
-        title: "Co-Founder & CTO",
-        duration: "Sep 2025 – Present",
-        bullets: [
-          "It's about time.",
-        ],
-      },
-    ],
-  },
-  {
-    organization: "Stanford University School of Medicine",
-    type: "Full-time",
-    location: "Palo Alto, California, United States",
-    roles: [
-      {
-        title: "Research Fellow",
-        duration: "Jun 2023 – Present",
-        bullets: [
-          "Area of Research: Multi-bed PET-CT Imaging for Early Detection of Cancer Cells",
-          "Leading a team to develop BiRAT: Software for Pre-Clinical 3D Image Processing, Archiving / Translation",
-          "Designed and developed a novel 3D Multi-bed Removal Algorithm for PET-CT scans",
-          "PHASE 1 of work presented at World Molecular Imaging Congress, Montréal, Canada — 2024",
-          "PHASE 2 of work presented at World Molecular Imaging Congress, Alaska, USA — 2025",
-          "Collaborator: Dr. Frezghi Habte, Director — Stanford Center for Innovation in In-Vivo Imaging (SCi3)",
-        ],
-      },
-    ],
-  },
-  {
-    organization: "REPLACI",
-    type: "Part-time",
-    location: "Greater Bengaluru Area · Remote",
-    roles: [
-      {
-        title: "Technology Strategist",
-        duration: "Oct 2024 – Present",
-        bullets: [
-          "Invented a novel, patent-pending furniture replacement engine for 2D images",
-          "Leading the full engineering lifecycle for Full-stack, 3D Design, AI and Computer Vision teams",
-          "Built engineering culture, recruited talent, and drove technical ramp-ups for rapid scaling",
-        ],
-      },
-    ],
-  },
-  {
-    organization: "Origin",
-    type: "Full-time",
-    location: "Greater Bengaluru Area · On-site",
-    roles: [
-      {
-        title: "Senior Perception Engineer",
-        duration: "Aug 2024 – Aug 2025",
-        bullets: [
-          "Built and scaled the Computer Vision & Perception (CVP) Team from scratch as a Founding Engineer",
-          "Architected and deployed an EOA vision system for drywall-finishing robot using UR10e 6DOF",
-          "Setup scalable VLM / VLA data pipeline with prompt templates from 750GB+ videos",
-          "Developed 20+ CV modules incl. FFT filter, 3× faster flat-field, and ECC-based high-res image stitching",
-          "Built deep-learning model training packages for object detection and segmentation tasks",
-          "Designed and integrated vision-assisted sanding correction algorithm with ROS2-based mechanism",
-          "Built 2D→3D calibration pipelines for Sony IMX545 (GS/RS/fisheye) cameras with Livox 3D LiDAR",
-          "Led collection of 100K+ images across 6 datasets and automated GT labeling with CVAT and heuristics",
-          "Authored technical design documents on novel model architectures and annotation protocols",
-          "Designed custom imaging setups and specialized high-resolution image analysis tools",
-          "Mentored Junior CV Engineers, conducted code reviews, hiring, and 400+ technical interviews",
-        ],
-      },
-    ],
-  },
-  {
-    organization: "OpenCV",
-    type: "Full-time",
-    location: "Palo Alto, California, United States",
-    overallDuration: "Apr 2023 – Aug 2024",
-    roles: [
-      {
-        title: "Senior Computer Vision Engineer",
-        duration: "Apr 2024 – Aug 2024",
-        bullets: [
-          "Area of Research 1: Machine Perception and 3D LiDAR, RADAR / Stereo Vision for Autonomous Vehicles",
-          "Area of Research 2: Multi-Modal Digital & Computational Pathology",
-          "Area of Research 3: MLOps for ASR on Fine-Tuned WhisperX using GPU-Accelerated Containers",
-        ],
-      },
-      {
-        title: "Computer Vision Engineer",
-        duration: "Apr 2023 – Apr 2024",
-        bullets: [
-          "Designed & developed an Interactive Computer Vision Console for Broadcom BCM2711 SoC (64-bit)",
-          "Extensive R&D on Generative AI models: TXT2VIDEO, IMG2VIDEO, VIDEO2VIDEO, SDXL 1.0",
-          "Robust Small Object Detection on Multi-spectral Satellite Imagery",
-          "Multi-class Face Recognition with Anti-Spoofing using Monocular Depth Perception",
-          "GPUs used for Training: NVIDIA A100 XSM4, RTX A6000, RTX 4080, TESLA P100, TESLA T4 (MULTI)",
-          "Research Article Contributor: learnopencv.com",
-        ],
-      },
-    ],
-  },
-  {
-    organization: "Modernmonklabs",
-    type: "Internship",
-    location: "Greater Bengaluru Area · On-site",
-    roles: [
-      {
-        title: "AI Research Engineer",
-        duration: "Apr 2022 – Nov 2022",
-        bullets: [
-          "Designed and developed various AI Pipelines (Synthetic Datasets), and Image Dissection Tool",
-          "Extensive Research: SOTA Object Detectors (YOLO), Variational Autoencoders for B/W Image Coloration",
-          "Implemented 3D Vision Transformer for Classification of Viral Pneumonia on Chest MRI",
-          "Authored Research Articles: Multi-agent Planning, Expectation Maximization Algorithm, Kalman Filter",
-          "Management of AWS Infrastructure",
-        ],
-      },
-    ],
-  },
-  {
-    organization: "Google",
-    location: "Greater Bengaluru Area",
-    roles: [
-      {
-        title: "Core Team Member",
-        duration: "Sep 2021 – Aug 2022",
-        bullets: [
-          "Delivered multiple keynotes and hands-on sessions on Google Crowd Source, Explore ML, Pandas, Matplotlib for 500+ students",
-          "Provided assistance to manage 30 Days of Google Cloud | Explore ML",
-          "Delivered keynotes on Explore ML, Pandas Library for Data Science, and MatPlotLib for Data Science",
-        ],
-      },
-    ],
-  },
-  {
-    organization: "TotalCross Platform",
-    location: "Portugal",
-    roles: [
-      {
-        title: "Technical Consultant",
-        duration: "Jul 2021 – Aug 2021",
-        bullets: [
-          "Reported directly to COO: Tested the pilot KnowCode Product (now FlutterVision) — AI-based GUI Tool with 2500+ active users",
-          "Provided fixes for critical bugs, UI redesign strategies in the form of detailed technical review",
-          "Proposed Figma-to-Flutter code conversion feature and drag-drop methodology for embedded deployment",
-        ],
-      },
-    ],
-  },
-  {
-    organization: "Saint-Gobain",
-    type: "Internship",
-    location: "Greater Bengaluru Area · On-site",
-    roles: [
-      {
-        title: "Computer Vision Engineer",
-        duration: "Nov 2020 – Apr 2021",
-        bullets: [
-          "Development of PPE Safety Kit Detection System for Factories",
-          "Defined the convolutional neural network architecture with YOLOv4 for Object Detection",
-          "Designed and developed the Multi-processing Pipeline",
-          "Contributed towards system integration of web-application using Django Framework",
-        ],
-      },
-    ],
-  },
-];
-
 export const publications: Publication[] = [
   {
     title: "MANTLE: A Framework for Adaptive In-Situ Planetary Perception Using a Modular Uplink Principle",
@@ -225,6 +37,7 @@ export const publications: Publication[] = [
     year: 2026,
     highlight: true,
     link: "https://arxiv.org/abs/2608.28724",
+    description: "Accepted for publication and presentation at the IEEE Aerospace Conference 2027 (6 - 13 March), at the Yellowstone Conference Center in Big Sky, Montana, USA.",
     citation: `@misc{durai2026mantleframeworkadaptiveinsitu,
       title={MANTLE: A Framework for Adaptive In-Situ Planetary Perception Using a Modular Uplink Principle}, 
       author={Pranav Durai and Gary Doran},
@@ -526,27 +339,6 @@ export const talks: Talk[] = [
     title: "Advanced 3D Reconstruction using NeRF for Crop Health Monitoring",
     venue: "Indian Institute of Science (IISc) – Bangalore, India",
     year: 2023,
-  },
-];
-
-export const achievements: Achievement[] = [
-  {
-    text: "Presented research on quantitative imaging biomarkers at the World Molecular Imaging Congress (WMIC).",
-  },
-  {
-    text: "Achieved 100% classification accuracy on benchmark Mars terrain dataset using MarsFormer architecture.",
-  },
-  {
-    text: "Core contributor to SAHI (Slicing Aided Hyper Inference), an open-source library with 4,000+ GitHub stars.",
-  },
-  {
-    text: "Invited speaker at IIT Madras and IIT Bombay for guest lectures on AI and computer vision.",
-  },
-  {
-    text: "Developed and deployed AI systems processing 10,000+ medical images for clinical decision support.",
-  },
-  {
-    text: "Founded FRNTL — building next-generation AI perception systems for industrial and defense verticals.",
   },
 ];
 

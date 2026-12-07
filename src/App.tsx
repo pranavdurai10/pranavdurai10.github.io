@@ -2,7 +2,6 @@
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import About from "./components/About";
-import Experience from "./components/Experience";
 import Publications from "./components/Publications";
 import Patents from "./components/Patents";
 import Projects from "./components/Projects";
@@ -20,7 +19,6 @@ function App() {
         <Hero />
         <About />
         <Gallery />
-        <Experience />
         <Publications />
         <Patents />
         <Projects />

@@ -5,7 +5,6 @@ import { FiMail } from "react-icons/fi";
 const navLinks = [
   { label: "About", href: "#about" },
   { label: "Milestones", href: "#milestones" },
-  { label: "Experience", href: "#experience" },
   { label: "Publications", href: "#publications" },
   { label: "Patents", href: "#patents" },
   { label: "Projects", href: "#projects" },
